@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.FamilyGuardParent" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="colorSurface">@color/app_background</item>
+        <item name="colorPrimary">@color/primary_color</item>
+        <item name="colorSecondaryContainer">#263C35</item>
+        <item name="colorOnSurface">#F1F5F3</item>
+        <item name="colorOnSurfaceVariant">#B8C5BF</item>
+
+    </style>
+
+    <style name="Theme.FamilyGuardParent" parent="Base.Theme.FamilyGuardParent" />
+
+</resources>

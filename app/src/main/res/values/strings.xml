@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">FamilyGuardParent</string>
+
+    <string name="device">Device</string>
+    <string name="notice">Notice</string>
+    <string name="my_profile">Profile</string>
+    <string name="live_monitoring">Live Monitoring</string>
+    <string name="usage_report">Usage Report</string>
+    <string name="view_report">View report</string>
+    <string name="synced_now">● Synced now</string>
+    <string name="today_s_overview">Today\'s overview</string>
+    <string name="alex_s_device">Alex\'s device </string>
+    <string name="_1h_45m">1h 45m</string>
+    <string name="of_3h_daily_limit">of 3h daily limit</string>
+    <string name="screen_time_total_daily_usage">Screen Time · Total daily usage</string>
+    <string name="_18">↓ 18%</string>
+    <string name="remote_camera">Remote Camera</string>
+    <string name="screen_mirroring">Screen Mirroring</string>
+    <string name="one_way_audio">One-Way Audio</string>
+    <string name="block_all_apps">Block All Apps</string>
+    <string name="blocked">All apps except Allowed Apps will be blocked.</string>
+    <string name="live_location">Live Location</string>
+    <string name="full_map">Full map</string>
+    <string name="oak_avenue">Oak Avenue</string>
+    <string name="inside_school_zone">✓ Inside School zone</string>
+    <string name="usage_safety">Usage Safety</string>
+    <string name="snapshot_amp_recording"><![CDATA[Snapshot & Recording]]></string>
+    <string name="device_activity">Device Activity</string>
+    <string name="small_check_ins_lasting_trust">Small check-ins lasting trust</string>
+    <string name="riverside_school_updated_today_9_40_am">Riverside School · Updated today, 9:40 AM</string>
+    <string name="location">📍</string>
+    <string name="awareness_and_permission">Use with your child\'s awareness and permission.</string>
+</resources>

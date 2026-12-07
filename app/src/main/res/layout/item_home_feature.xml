@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:minHeight="120dp"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvFeatureIcon"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="?attr/colorSurfaceContainer"
+        android:gravity="center"
+        android:text="◷"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="28sp" />
+
+    <TextView
+        android:id="@+id/tvFeatureTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:maxLines="2"
+        android:text="Feature Name"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="13sp" />
+
+</LinearLayout>

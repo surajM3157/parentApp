@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.FamilyGuardParent" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="colorSurface">@color/app_background</item>
+        <item name="colorPrimary">@color/primary_color</item>
+
+    </style>
+
+    <style name="Theme.FamilyGuardParent" parent="Base.Theme.FamilyGuardParent" />
+
+</resources>
