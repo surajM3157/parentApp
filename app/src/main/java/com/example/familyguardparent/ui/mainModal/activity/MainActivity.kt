@@ -1,8 +1,6 @@
 package com.example.familyguardparent.ui.mainModal.activity
 
-import android.graphics.Color
-import android.graphics.drawable.ColorDrawable
-import android.graphics.drawable.Drawable
+import android.content.res.ColorStateList
 import androidx.core.content.ContextCompat
 import com.example.familyguardparent.R
 import com.example.familyguardparent.baseBind.BaseBindActivity
@@ -15,7 +13,6 @@ import com.google.android.material.tabs.TabLayoutMediator
 
 
 class MainActivity : BaseBindActivity<ActivityMainBinding>() {
-
     private lateinit var adapter: ViewPagerAdapter
 
     override fun getViewBinding() = ActivityMainBinding.inflate(layoutInflater)
@@ -26,26 +23,21 @@ class MainActivity : BaseBindActivity<ActivityMainBinding>() {
         binding.viewPager.adapter = adapter
 
         setupTabLayout()
-        openAlarmScreen()
+        openScreen()
     }
 
     private fun setupTabLayout() {
 
         val tabTitles = listOf(
-            getString(R.string.notice),
-            getString(R.string.device),
-            getString(R.string.my_profile)
+            getString(R.string.notice), getString(R.string.device), getString(R.string.my_profile)
         )
 
         val tabIcons = listOf(
-            R.drawable.ic_bell,
-            R.drawable.ic_phone,
-            R.drawable.ic_user
+            R.drawable.ic_bell, R.drawable.ic_phone, R.drawable.ic_user
         )
 
         TabLayoutMediator(
-            binding.tabLayout,
-            binding.viewPager
+            binding.tabLayout, binding.viewPager
         ) { tab, position ->
 
             val tabBinding = ItemTabBinding.inflate(layoutInflater)
@@ -57,22 +49,20 @@ class MainActivity : BaseBindActivity<ActivityMainBinding>() {
 
         }.attach()
 
-        binding.tabLayout.addOnTabSelectedListener(
-            object : TabLayout.OnTabSelectedListener {
+        binding.tabLayout.addOnTabSelectedListener(object : TabLayout.OnTabSelectedListener {
 
-                override fun onTabSelected(tab: TabLayout.Tab) {
-                    updateTab(tab, true)
-                }
-
-                override fun onTabUnselected(tab: TabLayout.Tab) {
-                    updateTab(tab, false)
-                }
-
-                override fun onTabReselected(tab: TabLayout.Tab) {
-                    updateTab(tab, true)
-                }
+            override fun onTabSelected(tab: TabLayout.Tab) {
+                updateTab(tab, true)
             }
-        )
+
+            override fun onTabUnselected(tab: TabLayout.Tab) {
+                updateTab(tab, false)
+            }
+
+            override fun onTabReselected(tab: TabLayout.Tab) {
+                updateTab(tab, true)
+            }
+        })
 
         updateTab(binding.tabLayout.getTabAt(1)!!, true)
     }
@@ -85,26 +75,36 @@ class MainActivity : BaseBindActivity<ActivityMainBinding>() {
 
         tabBinding.iconContainer.isSelected = selected
 
-//        tabBinding.tabIcon.setColorFilter(
-//            if (selected) Color.WHITE
-//            else getColorInt(R.color.icon_color)
-//        )
-        tabBinding.tabIcon.background =
-            if (selected) {
-                ContextCompat.getDrawable(
-                    this,
-                    R.drawable.ic_device_indicator
-                )
+        // Background change
+        tabBinding.iconContainer.background = if (selected) {
+                ContextCompat.getDrawable(this, R.drawable.ic_device_indicator)
             } else {
-                ColorDrawable(Color.parseColor("#000000"))
+                null
             }
+
+        // Icon tint color change
+        tabBinding.tabIcon.imageTintList = ColorStateList.valueOf(
+                getColorInt(
+                    if (selected) {
+                        R.color. icon_color
+                    } else {
+                        R.color.secondary_text
+                    }
+                )
+            )
+
+        // Text color change
         tabBinding.tabTitle.setTextColor(
-            if (selected) getColorInt(R.color.icon_color)
-            else Color.parseColor("#000000")
+            getColorInt(
+                if (selected) {
+                    R.color.text_color
+                } else {
+                    R.color. secondary_text
+                }
+            )
         )
     }
-
-    private fun openAlarmScreen() {
+    private fun openScreen() {
         binding.viewPager.setCurrentItem(1, false)
     }
 }
