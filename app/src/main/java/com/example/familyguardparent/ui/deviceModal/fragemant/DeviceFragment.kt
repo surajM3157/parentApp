@@ -1,4 +1,4 @@
-package com.example.familyguardparent.ui.homeModal.fragemant
+package com.example.familyguardparent.ui.deviceModal.fragemant
 
 import android.view.LayoutInflater
 import android.view.ViewGroup

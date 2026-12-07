@@ -20,7 +20,7 @@
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/tabLayout"
         android:layout_width="0dp"
-        android:layout_height="95dp"
+        android:layout_height="?actionBarSize"
         app:tabGravity="fill"
         app:tabPaddingStart="0dp"
         app:tabPaddingEnd="0dp"

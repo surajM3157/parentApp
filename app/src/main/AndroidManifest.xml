@@ -21,6 +21,23 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".ui.homeModal.activity.LocationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FamilyGuardParent"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.homeModal.activity.NotificationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.homeModal.activity.RemoteMonitoringActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.homeModal.activity.SignInActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
