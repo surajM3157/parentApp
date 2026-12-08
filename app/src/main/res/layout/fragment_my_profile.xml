@@ -6,7 +6,6 @@
     tools:context=".ui.myProfileModal.fragemant.MyProfileFragment">
 
     <TextView
-        android:id="@+id/tvWorldClock"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:gravity="center"
