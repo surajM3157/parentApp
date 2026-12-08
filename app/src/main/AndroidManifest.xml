@@ -3,7 +3,8 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <application
-        android:allowBackup="true"
+        android:name=".di.FamilyGuardApp"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
@@ -12,7 +13,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.FamilyGuardParent">
         <activity
-            android:name=".ui.mainModal.activity.MainActivity"
+            android:name=".ui.onBoardingModal.activity.OnboardingActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -21,6 +22,17 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".ui.mainModal.activity.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FamilyGuardParent"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.onBoardingModal.activity.SignInActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>
