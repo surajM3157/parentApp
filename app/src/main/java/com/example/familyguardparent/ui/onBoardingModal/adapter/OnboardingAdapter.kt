@@ -1,4 +1,4 @@
-package com.example.familyguardparent.ui.homeModal.adapter
+package com.example.familyguardparent.ui.onBoardingModal.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup

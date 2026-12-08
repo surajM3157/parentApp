@@ -1,13 +1,14 @@
-package com.example.familyguardparent.ui.homeModal.activity
+package com.example.familyguardparent.ui.onBoardingModal.activity
 
 
+import android.content.Intent
 import android.view.View
 import android.widget.LinearLayout
 import androidx.viewpager2.widget.ViewPager2
 import com.example.familyguardparent.R
 import com.example.familyguardparent.baseBind.BaseBindActivity
 import com.example.familyguardparent.databinding.ActivityOnboardingBinding
-import com.example.familyguardparent.ui.homeModal.adapter.OnboardingAdapter
+import com.example.familyguardparent.ui.onBoardingModal.adapter.OnboardingAdapter
 
 
 class OnboardingActivity : BaseBindActivity<ActivityOnboardingBinding>() {
@@ -38,15 +39,17 @@ class OnboardingActivity : BaseBindActivity<ActivityOnboardingBinding>() {
                 updateIndicators(position)
 
                 binding.btnNext.text = if (position == images.lastIndex) {
-                    "Get Started"
+                    getString(R.string.get_start)
+
                 } else {
                     getString(R.string.next)
                 }
+                binding.tvSkip.visibility =
+                    if (position == images.lastIndex) View.GONE else View.VISIBLE
             }
         })
 
         binding.btnNext.setOnClickListener {
-
             val currentPosition = binding.viewPager.currentItem
             if (currentPosition < images.lastIndex) {
                 binding.viewPager.currentItem = currentPosition + 1
@@ -55,7 +58,8 @@ class OnboardingActivity : BaseBindActivity<ActivityOnboardingBinding>() {
             }
         }
         binding.tvSkip.setOnClickListener {
-            finishOnboarding()
+            binding.viewPager.currentItem = images.lastIndex
+
         }
     }
 
@@ -88,6 +92,7 @@ class OnboardingActivity : BaseBindActivity<ActivityOnboardingBinding>() {
     }
 
     private fun finishOnboarding() {
-        finish()
+        startActivity(Intent(this, SignInActivity::class.java))
+//        finish()
     }
 }

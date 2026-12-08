@@ -31,6 +31,7 @@
     <string name="awareness_and_permission">Use with your child\'s awareness and permission.</string>
     <!-- Strings used for fragments for navigation -->
     <string name="next">Next</string>
+    <string name="get_start">Get Started</string>
 
     <string name="skip">Skip</string>
     <string name="track_detaile">Track your child\'s real-time location, and get alerts when they enter or leave geofences to guard their safety.</string>
@@ -43,4 +44,6 @@
     <string name="familyguard">FamilyGuard</string>
     <string name="or">OR</string>
     <string name="email_address">Use your email address</string>
+    <string name="do_not_have_an_account">Do not have an account?</string>
+    <string name="sign_up">Sign up</string>
 </resources>

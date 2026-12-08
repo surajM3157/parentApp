@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".ui.homeModal.activity.SignInActivity">
+    tools:context=".ui.onBoardingModal.activity.SignInActivity">
 
     <!-- Brand Header -->
     <LinearLayout
@@ -202,11 +202,11 @@
 
     <!-- OR Divider -->
     <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="20dp"
-        android:layout_marginTop="200dp"
-        app:layout_constraintBottom_toTopOf="@id/layoutSignUp"
+        android:layout_marginTop="55dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/cardEmailSignIn">
@@ -252,18 +252,18 @@
         android:id="@+id/layoutSignUp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="55dp"
+        android:layout_marginTop="15dp"
         android:gravity="center"
         android:orientation="horizontal"
-        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent">
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="@font/medium"
-            android:text="Do not have an account?"
+            android:text="@string/do_not_have_an_account"
             android:textColor="@color/secondary_text"
             android:textSize="14sp" />
 
@@ -272,7 +272,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="5dp"
             android:fontFamily="@font/bold"
-            android:text="Sign up"
+            android:text="@string/sign_up"
             android:textColor="@color/icon_color"
             android:textSize="14sp" />
 
