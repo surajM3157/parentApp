@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "269586549519",
+    "project_id": "familyfuardparent",
+    "storage_bucket": "familyfuardparent.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269586549519:android:b568a89a50ad59defa0c7a",
+        "android_client_info": {
+          "package_name": "com.example.familyguardparent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "269586549519-fsfctqffpd4q8964a22gnsj3nto7fs80.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnxogQnt-4YCySiJPm2-UTcrs-pF-WNFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "269586549519-fsfctqffpd4q8964a22gnsj3nto7fs80.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -18,12 +18,11 @@ class MainActivity : BaseBindActivity<ActivityMainBinding>() {
     override fun getViewBinding() = ActivityMainBinding.inflate(layoutInflater)
 
     override fun initView() {
-
         adapter = ViewPagerAdapter(this)
         binding.viewPager.adapter = adapter
 
-        setupTabLayout()
         openScreen()
+        setupTabLayout()
     }
 
     private fun setupTabLayout() {
@@ -64,7 +63,12 @@ class MainActivity : BaseBindActivity<ActivityMainBinding>() {
             }
         })
 
-        updateTab(binding.tabLayout.getTabAt(1)!!, true)
+        for (i in 0 until binding.tabLayout.tabCount) {
+            val tab = binding.tabLayout.getTabAt(i)
+            if (tab != null) {
+                updateTab(tab, i == binding.tabLayout.selectedTabPosition)
+            }
+        }
     }
 
     private fun updateTab(tab: TabLayout.Tab, selected: Boolean) {

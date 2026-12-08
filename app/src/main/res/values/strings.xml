@@ -72,4 +72,15 @@
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
         vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
     </string>
+    <string name="skip">Skip</string>
+    <string name="track_detaile">Track your child\'s real-time location, and get alerts when they enter or leave geofences to guard their safety.</string>
+    <string name="child_notification">Synchronously receive app notifications from your child\'s device to understand their app usage.</string>
+    <string name="camera_and_microphone">Remote viewing of the child\'s device screen, checking their surroundings through the device\'s camera and microphone.</string>
+    <string name="sign_in_with_email">Sign in with Email</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="choose_a_sign_in_method">Choose a sign-in method</string>
+    <string name="you_need_to_sign_in">You need to sign in</string>
+    <string name="familyguard">FamilyGuard</string>
+    <string name="or">OR</string>
+    <string name="email_address">Use your email address</string>
 </resources>
